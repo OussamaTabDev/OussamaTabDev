@@ -1,26 +1,46 @@
-# 👋 Hi, I'm Oussama — Developer & Tech Enthusiast
+# 👋 Hi, I'm Oussama Tabzioui
 
-🎓 I'm a Computer Science student at **UMI Meknes** (B.Sc. in Mathematics & Computer Science), passionate about building practical, creative, and meaningful software. <br/>
-**My website :** [OussamaTabzioui.com](https://oussamatabdev.github.io/oussama-tabzioui)
-<br/>
-<br/>
-🚀 **What I Do**
-- 🖥️ I develop full-stack web applications with **PHP (Vanilla & Laravel)**, **Django**, and **Flask**
-- 🧠 I'm exploring **AI & Machine Learning**, especially in the field of **fault detection and prediction in electrical systems**
-- 🖼️ I'm building OCR & digitization tools for Arabic handwritten text and Quran manuscripts
-- 📱 I build cross-platform mobile apps
-- 🛠️ I'm also working with **Godot** for 2D game development, with a focus on AI behavior and gameplay polish
+**Software Developer** · Desktop · Mobile · Backend
 
-🧪 **Current Projects**
-- **📚 University Library System** (Django): full library management (borrowing, digital content, reports)
-- **🧠 AI-based Fault Detection System**: ML and deep learning models (FNN, CNN, LSTM, SVC, etc.)
-- **📖 Mushaf Muhammadi Digitization**: Custom Arabic font, OCR system, and full Islamic app with Quran, Tajweed, Adhkar
+Independent developer based in **Casablanca, Morocco**. I design and ship commercial products across the stack — from Electron + React desktop suites to mobile/PWA apps and AI-integrated tools — from prototype to production.
 
-🛠️ **Tech Stack**
+---
+
+## 🚀 What I Do
+
+- **Desktop software** — commercial Electron + React suites, offline-first and self-hosted
+- **Mobile & PWA** — cross-platform apps that work offline on any device
+- **Backend & full-stack** — Django REST, Flask, Node.js, REST API design, database optimization
+- **Document automation** — custom templating engines with logic (for/if), dynamic PDF generation
+- **AI integration** — scikit-learn models for real-time analytics and productivity insights
+
+## 📦 Products
+
+| Project | Description |
+|---|---|
+| **Maktabaty Pro** | Commercial library-management suite (Electron + React). Trilingual RTL/LTR, document automation cutting turnaround time by up to 60%. |
+| **Clinic OS** | Commercial clinic-management app (Electron + React). Self-hosted only, for maximum data privacy and compliance. |
+| **NourHuda** | Open-source Azan & Quran app (المصحف المحمدي) with tafsir — mobile + PWA. |
+| **TemplateFlow** | Prototype dynamic document engine — the foundation of Maktabaty Pro and Clinic OS. |
+| **Tracker** | Open-source AI productivity app — Django + React + Tauri + scikit-learn. |
+| **Library Manager** | Django REST + React borrowing system with student and admin dashboards. |
+
+## 🛠️ Tech Stack
+
 ```text
-Languages: Python, PHP, Java, Kotlin, JavaScript, Dart
-Frameworks: Django, Flask, Laravel, React, Flutter
-ML/AI: Scikit-learn, TensorFlow, NumPy, pandas
-Databases: MySQL, PostgreSQL, SQLite
-Tools: Git, Docker, XAMPP, Figma, VS Code, Android Studio
-Game Dev: Godot Engine
+Languages:  Python, JavaScript, TypeScript, Java, SQL, C, Rust, PHP
+Frameworks: Django, Flask, React, Node.js, Electron, Tauri, Tailwind CSS, PWA
+AI / Data:  Scikit-learn, TensorFlow, NumPy, pandas
+Databases:  PostgreSQL, MySQL, SQLite, IndexedDB
+DevOps:     Git, Docker, Linux, CI/CD, REST APIs
+```
+
+## 📫 Let's Connect
+
+- 🌐 [Portfolio](https://oussamatabdev.github.io/oussama-tabzioui/)
+- 💼 [LinkedIn](https://linkedin.com/in/OussamaTabDev)
+- 📧 [OussamaTabzioui09@gmail.com](mailto:OussamaTabzioui09@gmail.com)
+
+---
+
+> *"Clean architecture, real performance, practical impact."*
