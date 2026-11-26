@@ -4,6 +4,8 @@
 
 Independent developer based in **Casablanca, Morocco**. I design and ship commercial products across the stack — from Electron + React desktop suites to mobile/PWA apps and AI-integrated tools — from prototype to production.
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6b327938-f65f-4929-ac21-febf39b04bce" />
+
 ---
 
 ## 🚀 What I Do
